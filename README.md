@@ -18,3 +18,4 @@ Every board is generated from the date, so everyone worldwide solves the same wa
 - Unlimited mode: https://playwafflegame.app/unlimited/
 - Archive: https://playwafflegame.app/archive/
 - Today's answers: https://playwafflegame.app/waffle-answer-today/
+- Today's game: https://playwafflegame.app/waffle-game-today/
